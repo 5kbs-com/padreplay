@@ -1,12 +1,12 @@
 <div class="pr-app">
   <section class="pr-stage" tabindex="0" aria-label="Game screen" data-pr-stage>
     <div class="pr-empty" data-pr-drop>
-      <span class="pr-system-tags"><span>NES</span><span>SNES</span><span>1–2 PLAYERS</span></span>
+      <span class="pr-system-tags"><span>NES</span><span>SNES</span><span>1 PLAYER</span></span>
       <svg class="pr-controller" viewBox="0 0 280 170" aria-hidden="true"><rect class="pr-pad-shadow" x="30" y="30" width="220" height="124" rx="50"/><path class="pr-pad-body" d="M80 30h120c27 0 38 18 42 42l9 49c4 25-18 39-35 21l-26-25H90l-26 25c-17 18-39 4-35-21l9-49c4-24 15-42 42-42Z"/><path class="pr-pad-line" d="M64 65h16v16h16v16H80v16H64V97H48V81h16Z"/><circle class="pr-pad-a" cx="208" cy="77" r="12"/><circle class="pr-pad-b" cx="181" cy="101" r="12"/><path class="pr-pad-line" d="M117 90h14m13 0h14"/><path class="pr-pad-wire" d="M140 30V15c0-8 14-8 14-15"/></svg>
-      <h3>NES / SNES emulator</h3><p>Open a local ROM. Save states and P2P multiplayer.</p>
+      <h3>NES / SNES emulator</h3><p>Open a local ROM. Save your progress locally.</p>
       <button type="button" class="button primary pr-open" data-pr-open><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h7l2 2h9l-2 11H3ZM3 7V4h7l2 3"/></svg><span>Choose a game</span><svg class="pr-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></button>
       <small>.nes · .sfc · .smc</small>
-      <button type="button" class="pr-text-button" data-pr-room><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="7" r="3"/><path d="M2 21v-4a6 6 0 0 1 12 0v4M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 4 5v2"/></svg><span>Multiplayer</span></button>
+      
     </div>
     <canvas data-pr-canvas width="256" height="240" aria-label="Emulated game" hidden></canvas>
     <video data-pr-video autoplay playsinline aria-label="Remote game" hidden></video>
@@ -29,7 +29,7 @@
       <span class="pr-tool-divider"></span>
       <button type="button" data-pr-keys title="Controls" aria-label="Controls"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M7 16h10"/></svg></button>
       <button type="button" data-pr-cheat disabled title="Cheat" aria-label="Cheat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v7l-6 9a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M8 15h8"/></svg></button>
-      <button type="button" data-pr-room title="Multiplayer" aria-label="Multiplayer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="7" r="3"/><path d="M2 21v-4a6 6 0 0 1 12 0v4M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 4 5v2"/></svg></button>
+      
       <button type="button" data-pr-sound aria-label="Enable sound" title="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4-7 5H2v6h3l7 5ZM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg></button>
       <label class="pr-volume"><input data-pr-volume type="range" min="0" max="100" value="65" aria-label="Volume"></label>
       <button type="button" data-pr-fullscreen title="Full screen" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
