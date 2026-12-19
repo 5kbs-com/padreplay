@@ -1,16 +1,7 @@
 # PadReplay
 
-> Play NES/SNES games in your browser. Save games locally and connect with another player online.
+> Play your own NES and SNES files in the browser. Use a gamepad, keyboard or touch controls and save progress locally.
 
-The product page links to the emulator on 5KBS. Games are supplied by the user.
-
-## Pages
-
-- [Home](https://padreplay.kio.run/)
-- [Trang chủ](https://padreplay.kio.run/vi/)
-
-## Resources
-
-- [Site map](https://padreplay.kio.run/sitemap.xml)
-- [PadReplay page lookup](https://padreplay.kio.run/skills/padreplay-pages/SKILL.md)
-- [5KBS](https://www.5kbs.com/)
+- [Open the app](https://padreplay.kio.run/#app)
+- [Tiếng Việt](https://padreplay.kio.run/vi/)
+- [5KBS](https://www.5kbs.com/en/app/padreplay)
